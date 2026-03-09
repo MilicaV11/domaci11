@@ -1,0 +1,109 @@
+<!doctype html>
+<html>
+	<head>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
+			rel="stylesheet"
+		/>
+		<title>Milica Vasilić-Portfolio</title>
+		<link rel="stylesheet" type="text/css" href="style.css" />
+	</head>
+	<body>
+		<div class="pocetnaPozadina">
+			<header class="header">
+				<nav class="navigacija">
+					<ul class="meni">
+						<li><a href="#pocetna">Početna</a></li>
+						<li><a href="#info">O meni</a></li>
+						<li><a href="#radovi">Radovi</a></li>
+						<li><a href="#kontakt">Kontakt</a></li>
+					</ul>
+				</nav>
+			</header>
+
+			<section id="pocetna" class="pocetnaSekcija">
+				<div class="pocetnaText">
+					<h1>Milica <span class="prezime">Vasilić </span></h1>
+					<p class="podnaslov">Junior Frontend Developer | HTML & CSS</p>
+					<a href="#radovi" class="dugme">Pogledaj moje radove</a>
+				</div>
+				<div class="profilnaSlika">
+					<img src="slike/profil.PNG" alt="profilna slika" />
+				</div>
+			</section>
+		</div>
+		<section id="info" class="sekcija">
+			<div class="infoPozadina">
+				<h2>O meni</h2>
+				<p>
+					Junior frontend developer sa fokusom na HTML i CSS.Gradim uredne i
+					pregledne sajtove koristeći Flexbox,Grid i pravilnu strukturu
+					elemenata.
+				</p>
+			</div>
+		</section>
+
+		<section id="radovi" class="sekcija">
+			<div class="karticaProjekta">
+				<h2>Moji radovi</h2>
+
+				<div class="projekat">
+					<img src="slike/landing.jpeg" alt="landing" />
+					<div class="opis">
+						<h3>Landing stranica</h3>
+						<p>
+							Jednostavna i lična landing stranica napravljena pomoću HTML i CSS
+							tehnologija.Stranica prikazuje osnovne informacije o
+							autoru,uključujuci profilnu sliku,opis i navigaciju.
+						</p>
+					</div>
+				</div>
+				<div class="projekat">
+					<img src="slike/grid.jpeg" alt="grid" />
+					<div class="opis">
+						<h3>Grid projekat</h3>
+						<p>
+							Projekat prikazuje galeriju medijskih kartica rasporedjenih pomoću
+							CSS Grid tehnologije.Svaka kartica sadrži sliku,naslov i dodatne
+							informacije.
+						</p>
+					</div>
+				</div>
+				<div class="projekat">
+					<img src="slike/flex.jpeg" alt="flex" />
+					<div class="opis">
+						<h3>Flexbox raspored</h3>
+						<p>
+							Projekat prikazuje upotrebu CSS Flexbox-a za raspored više
+							elemenata u jednom redu.Svaki element sadrži sliku,naziv proizvoda
+							i cenu.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="kontakt" class="kontaktForma">
+			<div class="uvodForma">
+				<h2>Kontakt</h2>
+				<p>Ako želite da stupimo u kontakt,pošaljite poruku putem ove forme.</p>
+			</div>
+			<form>
+				<label for="email">Email</label>
+				<input type="email" id="email" placeholder="Unesite email" />
+
+				<label for="telefon">Telefon</label>
+				<input type="telefon" id="telefon" placeholder="Unesite telefon" />
+
+				<label for="poruka">Poruka</label>
+				<textarea id="poruka" placeholder="Unesite poruku"></textarea>
+
+				<button type="posalji">Pošalji ></button>
+			</form>
+		</section>
+
+		<footer class="futer">
+			<p>Copy&copy;2026 Milica Vasilić.Sva prava zadržana.</p>
+		</footer>
+	</body>
+</html>

@@ -1,0 +1,162 @@
+* {
+	margin: 0;
+	padding: 0px;
+	font-family: "Google Sans", sans-serif;
+}
+html {
+	scroll-behavior: smooth;
+}
+body {
+	background-color: white;
+	color: rgb(78, 73, 73);
+}
+.pocetnaPozadina {
+	background-color: black;
+}
+
+.navigacija {
+	display: flex;
+	justify-content: space-evenly;
+	padding: 20px 50px;
+	margin: 0px 40px;
+	background-color: #3d3b3a;
+	border-radius: 5px;
+}
+
+.meni {
+	list-style: none;
+	display: flex;
+	gap: 130px;
+}
+.meni a {
+	text-decoration: none;
+	color: white;
+}
+.meni a:hover {
+	color: #c29ecf;
+}
+.pocetnaSekcija {
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	height: 70vh;
+	padding: 30px;
+}
+.pocetnaText h1 {
+	font-size: 50px;
+	color: white;
+}
+.prezime {
+	color: #c29ecf;
+}
+.podnaslov {
+	margin-top: 10px;
+	color: black;
+	font-size: 20px;
+}
+.dugme {
+	display: inline-block;
+	text-decoration: none;
+	background-color: #e6d5eb;
+	color: black;
+	margin-top: 20px;
+	padding: 10px 25px;
+	border-radius: 6px;
+}
+.profilnaSlika img {
+	width: 260px;
+	border-radius: 25%;
+	box-shadow: 0px 5px 15px #f46ce7;
+}
+.infoPozadina {
+	background-color: white;
+	padding: 40px;
+	border-radius: 12px;
+	color: black;
+	box-shadow: 0px 0px 15px 2px;
+}
+
+.sekcija {
+	text-align: center;
+	padding: 80px 40px;
+	max-width: 1000px;
+	margin: auto;
+	background-color: white;
+	font-size: 18px;
+}
+.sekcija h2 {
+	margin-bottom: 25px;
+	text-align: center;
+}
+
+.karticaProjekta {
+	background-color: white;
+	color: black;
+	padding: 20px;
+	border-radius: 12px;
+	box-shadow: 0px 0px 15px 2px;
+}
+.projekat {
+	display: flex;
+	align-items: center;
+	gap: 40px;
+	margin-top: 50px;
+}
+.projekat img {
+	width: 350px;
+	border-radius: 10px;
+	margin: 20px;
+	padding-left: 100px;
+}
+.opis {
+	max-width: 500px;
+	margin: auto;
+	padding: 50px;
+}
+.kontaktForma {
+	background-color: #111;
+	color: white;
+	text-align: left;
+	padding: 60px;
+}
+.uvodForma {
+	text-align: center;
+	padding-bottom: 30px;
+}
+.uvodForma h2 {
+	padding-bottom: 20px;
+}
+
+form {
+	display: flex;
+	margin: auto;
+	flex-direction: column;
+	max-width: 400px;
+}
+input,
+textarea {
+	padding: 12px;
+	margin: 10px 0px;
+	border-radius: 8px;
+	border: none;
+	font-size: 15px;
+}
+button {
+	background: #d99bf0;
+	color: white;
+	padding: 12px;
+	border: none;
+	border-radius: 8px;
+	font-size: 16px;
+	cursor: pointer;
+}
+button:hover {
+	background: #b273c9;
+}
+
+.futer {
+	text-align: center;
+	padding: 20px;
+	background-color: #3d3b3a;
+	color: white;
+}
